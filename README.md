@@ -12,3 +12,7 @@ Hi, I am Luohuajunli
 - Technical Focus: Machine Learning and Graph Algorithms
 - Philosophy: Adopting a balanced and steady approach ("Zhongyong") to problem-solving and technical growth.
 - Languages: Chinese, Korean (Learning)
+
+### 📫 Let's Connect
+- **GitHub:** https://github.com/l13158242015
+- **Email:** l13158242015@gmail.com
